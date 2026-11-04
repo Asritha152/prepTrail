@@ -13,7 +13,7 @@ const LIST_QUERY = `
     ugcArticleDiscussionArticles(
       orderBy: $orderBy
       keywords: []
-      tagSlugs: ["interview-experience"]
+      tagSlugs: ["interview"]
       skip: $skip
       first: $first
     ) {
