@@ -1,7 +1,7 @@
 const supabase = require('./supabase');
 const { isGarbagePost } = require('./helpers');
 
-const LEETCODE_URL = 'https://leetcode.com/graphql';
+const LEETCODE_URL = 'https://leetcode.com/graphql';//this is leetcodes graph ql api
 const HEADERS = {
   'Content-Type': 'application/json',
   'User-Agent':
@@ -13,7 +13,7 @@ const LIST_QUERY = `
     ugcArticleDiscussionArticles(
       orderBy: $orderBy
       keywords: []
-      tagSlugs: ["interview-experience"]
+      tagSlugs: ["interview"]
       skip: $skip
       first: $first
     ) {
