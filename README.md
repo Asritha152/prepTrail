@@ -1,4 +1,4 @@
-# Asked
+# PrepTrail
 
 Interview questions companies actually asked, pulled from LeetCode interview-experience posts and sorted by round (DSA, OA, LLD, HLD, Behavioral).
 
